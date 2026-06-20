@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Product List</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        
+        <h1 class="page-title">Product Catalog</h1>
+
+        <div class="filter-container">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="searchInput" placeholder="Search products...">
+</div>
+<div class="category-container">
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+    </select>
+</div>
+<div class="popup-overlay" id="popupOverlay">
+    <div class="popup-card">
+        <span class="close-btn" id="closePopup">&times;</span>
+
+        <img id="popupImage">
+
+        <h2 id="popupTitle"></h2>
+
+        <p id="popupCategory"></p>
+
+        <p id="popupPrice"></p>
+
+        <p id="popupDescription"></p>
+    </div>
+</div>
+
+       <div id="products"></div>
+       <template id="product-template">
+           <div class="product">
+               <img class="product-image" alt="Product Image">
+               <h2 class="product-title"></h2>
+               <p class="product-category"></p>
+               <p class="product-price"></p>
+           </div>
+         </template>
+         
+    </body>
+</html>
